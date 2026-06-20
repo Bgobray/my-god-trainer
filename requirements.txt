@@ -1,0 +1,60 @@
+# ============================================================
+# 📦 REQUIREMENTS - Daftar Library Python yang Dibutuhkan
+# ============================================================
+# File ini berisi daftar semua "alat" (library) Python
+# yang akan diinstall di dalam Docker container.
+#
+# Analogi: Ini seperti "daftar belanja" - semua bahan
+# yang harus dibeli sebelum mulai masak.
+# ============================================================
+
+# --- LIBRARY DASAR ---
+
+# transformers (Hugging Face)
+# Library utama untuk load & fine-tune model AI
+# Berisi ribuan model pre-trained dari Hugging Face Hub
+# Di versi dummy ini belum dipakai, tapi akan dipakai nanti
+# transformers>=4.36.0
+
+# peft (Parameter-Efficient Fine-Tuning)
+# Library untuk LoRA - teknik fine-tuning yang hemat memori
+# Daripada train semua parameter (miliaran), LoRA hanya train sedikit
+# peft>=0.7.0
+
+# datasets (Hugging Face)
+# Library untuk load dataset dari Hugging Face Hub
+# Memudahkan download & preprocessing data training
+# datasets>=2.16.0
+
+# trl (Transformer Reinforcement Learning)
+# Library untuk training dengan teknik RLHF, DPO, GRPO
+# Akan dipakai kalau kamu ikut turnamen GRPO
+# trl>=0.7.0
+
+# torch (PyTorch)
+# Framework deep learning utama
+# Mesin yang menjalankan semua operasi neural network
+# Catatan: Di Docker sebenarnya, torch sudah ada di base image
+# torch>=2.1.0
+
+# accelerate
+# Library untuk distributed training (multi-GPU)
+# Memudahkan training di beberapa GPU sekaligus
+# accelerate>=0.25.0
+
+# bitsandbytes
+# Library untuk quantization (kompresi model)
+# Bisa load model besar di GPU kecil (4-bit, 8-bit)
+# bitsandbytes>=0.41.0
+
+# scipy
+# Library matematika & scientific computing
+# Dibutuhkan oleh beberapa operasi training
+scipy>=1.10.0
+
+# --- UNTUK VERSI DUMMY SAAT INI ---
+# Library di bawah cukup untuk menjalankan versi simulasi
+
+# Tidak perlu library tambahan untuk versi dummy
+# karena train.py hanya pakai: os, json, time, pathlib
+# yang sudah bawaan Python (standard library)
